@@ -1,5 +1,17 @@
 # Shadowlings
 
+> [!CAUTION]
+> **This project is insecure and has been archived. Do not use it.**
+>
+> Following the NSA announcement of December 2nd, 2026, the elliptic curve
+> cryptography this project relies on (including the BN254 curve that
+> underlies its Groth16 zero-knowledge proofs) is no longer considered secure.
+> Proofs can be forged, so anyone could take control of Shadowling accounts and
+> their funds. If you have deployed or used Shadowlings, move your funds out
+> immediately.
+>
+> This repository is kept for reference only and will not receive fixes.
+
 > [!WARNING]
 > Code in this repository is not audited and may contain serious security holes.
 > Use at your own risk.
